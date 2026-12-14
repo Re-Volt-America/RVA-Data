@@ -12,7 +12,7 @@ DEPENDENCIES
   rake (~> 13.1)
 
 RUBY VERSION
-   ruby 3.2.2p53
+   ruby 3.4.12p148
 
 BUNDLED WITH
    2.4.21
