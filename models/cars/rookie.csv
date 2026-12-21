@@ -10,7 +10,6 @@ Harvester,47.9,2.32,1.7,0.8,mud,Acclaim Studios London,TRUE
 Albatross GT,48.5,2.36,1.4,0.8,albatrossgt,BloodBTF,FALSE
 Condor GRV,51.5,2.73,1.5,0.8,condorgrv,TTDriver,FALSE
 Funk Flea,51.0,2.77,1.14,0.8,flea,MightyCucumber,FALSE
-M-Line,51.7,1.58,1.8,0.8,chibibus,NotDaijoubu,FALSE
 Tesla,54.1,1.51,3.0,0.8,lib2d_tesla,MightyCucumber,FALSE
 BigVolt,52.8,2.36,2.3,0.9,bigvolt,Acclaim Studios London,TRUE
 Col. Moss,52.8,2.17,1.5,0.9,moss,Acclaim Studios London,TRUE
@@ -25,6 +24,7 @@ Get Air,51.7,3.31,2.7,1.1,getair,MightyCucumber,FALSE
 Mostriciattolo,50.1,3.10,2.0,1.1,mostroitaliano,burner94,FALSE
 Dust Mite,50.5,1.98,1.2,1.2,mite,Acclaim Studios London,TRUE
 Piccino,50.1,3.11,0.85,1.2,midgetii,NotDaijoubu,FALSE
+M-Line,51.7,1.58,1.8,1.3,chibibus,NotDaijoubu,FALSE
 Toon Zoom,49.2,5.27,0.5,1.3,tzoom,MightyCucumber,FALSE
 Penguin,53.2,2.07,4,1.5,penguin,kiwi,FALSE
 Phat Slug,50.8,1.41,2.5,1.7,phat,Acclaim Studios London,TRUE
